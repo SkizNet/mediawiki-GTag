@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"gtag-desc": "Google Analytics ٹریکنگ",
+	"gtag-config-analyticsid": "Google Analytics کھاتہ ID (GT-xxxxxxx یا GTM-xxxxxxx)",
+	"gtag-config-anonymizeip": "Google Analytics کوں بھیجے ڳئے IP پتے گمنام کرو",
+	"gtag-config-enabletcf": "IAB شفافیت تے رضامندی فریم ورک دی مدد فعال کرو",
+	"gtag-config-honordnt": "DNT ہیڈر دا احترام کرو جیہڑا ݙکھیندے جو ورتݨ آلا ٹریک تھیوݨ کائنی چاہندا",
+	"gtag-config-tracksensitivepages": "UserLogin تے ترجیحاں جیہے ممکنہ حساس صفحیاں تے ٹریکنگ کوڈ شامل کرو",
+	"right-gtag-exempt": "Google Analytics دے ذریعے ٹریک نہ کیتا ونڄے"
+}
